@@ -1,0 +1,1 @@
+http://www.pythonforbeginners.com/cheatsheet/python-file-handling
